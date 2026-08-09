@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+psycopg2-binary
+python-dotenv
+asyncpg
+passlib[bcrypt]
+PyJWT
+python-multipart
+pydantic-settings
+httpx
+gunicorn
